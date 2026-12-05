@@ -1,0 +1,81 @@
+syntax = "proto3";
+
+package throttle.v1;
+
+option go_package = "github.com/mojibmohammad/mojib-systems/throttle/internal/gen/throttle/v1;throttlev1";
+
+service Throttle {
+  rpc Check(CheckRequest) returns (CheckResponse);
+  rpc AcquireLock(AcquireLockRequest) returns (AcquireLockResponse);
+  rpc ReleaseLock(ReleaseLockRequest) returns (ReleaseLockResponse);
+  rpc FencedWrite(FencedWriteRequest) returns (FencedWriteResponse);
+  rpc LockState(LockStateRequest) returns (LockStateResponse);
+  rpc Health(HealthRequest) returns (HealthResponse);
+}
+
+message CheckRequest {
+  string key = 1;
+  int64 limit = 2;
+  int64 window_ms = 3;
+  string algorithm = 4;
+  int64 cost = 5;
+}
+
+message CheckResponse {
+  bool allowed = 1;
+  int64 remaining = 2;
+  int64 reset_after_ms = 3;
+  string algorithm = 4;
+  bool degraded = 5;
+}
+
+message AcquireLockRequest {
+  string name = 1;
+  int64 ttl_ms = 2;
+  string kind = 3;
+}
+
+message AcquireLockResponse {
+  bool ok = 1;
+  string kind = 2;
+  int64 token = 3;
+  string value = 4;
+}
+
+message ReleaseLockRequest {
+  string name = 1;
+  int64 token = 2;
+  string value = 3;
+  string kind = 4;
+}
+
+message ReleaseLockResponse {
+  bool ok = 1;
+}
+
+message FencedWriteRequest {
+  string name = 1;
+  int64 token = 2;
+  string state = 3;
+}
+
+message FencedWriteResponse {
+  bool accepted = 1;
+}
+
+message LockStateRequest {
+  string name = 1;
+}
+
+message LockStateResponse {
+  string state = 1;
+  int64 token = 2;
+}
+
+message HealthRequest {}
+
+message HealthResponse {
+  bool ok = 1;
+  string redis = 2;
+  string fail_mode = 3;
+}

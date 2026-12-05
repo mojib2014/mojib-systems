@@ -1,0 +1,30 @@
+# Binaries and build output
+/bin/
+/throttle/bin/
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Go workspace / module cache artifacts
+/vendor/
+/go.work
+/go.work.sum
+
+# Local environment and secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Benchmark and runtime artifacts
+/bench/results/*.json
+/bench/results/*.csv
+/throttle/results/*.json
+/throttle/results/*.csv
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
