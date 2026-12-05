@@ -3,7 +3,7 @@ package server
 import (
 	"context"
 
-	throttlev1 "github.com/mojibmohammad/mojib-systems/throttle/internal/gen/throttle/v1"
+	throttlev1 "github.com/mojib2014/mojib-systems/throttle/internal/gen/throttle/v1"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )

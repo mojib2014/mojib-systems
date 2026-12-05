@@ -764,7 +764,7 @@ const file_throttle_proto_throttle_proto_rawDesc = "" +
 	"\vReleaseLock\x12\x1f.throttle.v1.ReleaseLockRequest\x1a .throttle.v1.ReleaseLockResponse\x12P\n" +
 	"\vFencedWrite\x12\x1f.throttle.v1.FencedWriteRequest\x1a .throttle.v1.FencedWriteResponse\x12J\n" +
 	"\tLockState\x12\x1d.throttle.v1.LockStateRequest\x1a\x1e.throttle.v1.LockStateResponse\x12A\n" +
-	"\x06Health\x12\x1a.throttle.v1.HealthRequest\x1a\x1b.throttle.v1.HealthResponseBUZSgithub.com/mojibmohammad/mojib-systems/throttle/internal/gen/throttle/v1;throttlev1b\x06proto3"
+	"\x06Health\x12\x1a.throttle.v1.HealthRequest\x1a\x1b.throttle.v1.HealthResponseBQZOgithub.com/mojib2014/mojib-systems/throttle/internal/gen/throttle/v1;throttlev1b\x06proto3"
 
 var (
 	file_throttle_proto_throttle_proto_rawDescOnce sync.Once

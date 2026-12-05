@@ -1,4 +1,5 @@
 SHELL := /bin/bash
+export PATH := $(HOME)/go/bin:$(PATH)
 GO ?= go
 REDIS_ADDR ?= 127.0.0.1:6379
 THROTTLE_INTEGRATION ?= 1
@@ -52,6 +53,6 @@ clean: ## Remove build artifacts
 	rm -rf bin results
 
 proto: ## Regenerate gRPC code
-	protoc --go_out=. --go_opt=module=github.com/mojibmohammad/mojib-systems \
-		--go-grpc_out=. --go-grpc_opt=module=github.com/mojibmohammad/mojib-systems \
-		proto/throttle.proto
+	cd .. && protoc --go_out=. --go_opt=module=github.com/mojib2014/mojib-systems \
+		--go-grpc_out=. --go-grpc_opt=module=github.com/mojib2014/mojib-systems \
+		throttle/proto/throttle.proto

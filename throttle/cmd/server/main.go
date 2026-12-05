@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"time"
 
-	throttlev1 "github.com/mojibmohammad/mojib-systems/throttle/internal/gen/throttle/v1"
-	"github.com/mojibmohammad/mojib-systems/throttle/internal/server"
+	throttlev1 "github.com/mojib2014/mojib-systems/throttle/internal/gen/throttle/v1"
+	"github.com/mojib2014/mojib-systems/throttle/internal/server"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/reflection"
 )

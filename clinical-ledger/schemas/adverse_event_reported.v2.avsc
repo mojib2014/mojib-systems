@@ -1,0 +1,24 @@
+{
+  "type": "record",
+  "name": "AdverseEventReported",
+  "namespace": "com.mojib.clinical",
+  "doc": "Synthetic clinical-trial adverse event report. v2 adds status with a default, so it is backward compatible.",
+  "fields": [
+    {"name": "eventId", "type": "string", "doc": "Producer-assigned idempotency key."},
+    {"name": "eventType", "type": "string"},
+    {"name": "schemaVersion", "type": "int"},
+    {"name": "aggregateId", "type": "string", "doc": "trial/{trialId}/subject/{subjectId}"},
+    {"name": "occurredAt", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "correlationId", "type": "string"},
+    {"name": "causationId", "type": "string"},
+    {"name": "actor", "type": "string"},
+    {"name": "trialId", "type": "string"},
+    {"name": "subjectId", "type": "string"},
+    {"name": "term", "type": "string"},
+    {"name": "severity", "type": "string"},
+    {"name": "onsetDate", "type": "string", "doc": "ISO-8601 date (YYYY-MM-DD)."},
+    {"name": "reporter", "type": "string"},
+    {"name": "notes", "type": "string", "doc": "Synthetic free text; redacted before indexing."},
+    {"name": "status", "type": "string", "default": "open", "doc": "open|closed. Added in v2 with a default."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "record",
+  "name": "AdverseEventSeverityChanged",
+  "namespace": "com.mojib.clinical",
+  "doc": "Synthetic clinical-trial adverse event severity change. v1 envelope + payload.",
+  "fields": [
+    {"name": "eventId", "type": "string"},
+    {"name": "eventType", "type": "string"},
+    {"name": "schemaVersion", "type": "int"},
+    {"name": "aggregateId", "type": "string"},
+    {"name": "occurredAt", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "correlationId", "type": "string"},
+    {"name": "causationId", "type": "string"},
+    {"name": "actor", "type": "string"},
+    {"name": "previousSeverity", "type": "string"},
+    {"name": "newSeverity", "type": "string"},
+    {"name": "reason", "type": "string"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "startedAt": "2026-12-05T18:07:10.492186Z",
+  "database": "trial_bench",
+  "topic": "clinical.bench.events.1796494030514474000",
+  "targetRatePerMin": 10000,
+  "targetReports": 10000,
+  "configuredDurationNs": 60000000000,
+  "produceDurationNs": 60006863084,
+  "totalDurationNs": 72637370000,
+  "waitDurationNs": 225367000,
+  "producedReports": 10000,
+  "producedRecords": 10627,
+  "duplicateRecords": 116,
+  "suppressedDuplicates": 116,
+  "v1Reports": 969,
+  "severityChanges": 511,
+  "expectedEvents": 10511,
+  "ingestRecordsPerSec": 177.096409541087,
+  "reportsPerMin": 9998.856283490375,
+  "counts": {
+    "eventLog": 10511,
+    "processedEvents": 10511,
+    "projectionA": 6329,
+    "projectionB": 6329
+  },
+  "latency": {
+    "count": 10511,
+    "p50Ms": 9.053,
+    "p95Ms": 13.346,
+    "p99Ms": 16.491,
+    "maxMs": 56.428
+  },
+  "rebuild": {
+    "fromSchema": "projection_a",
+    "toSchema": "projection_b",
+    "events": 10627,
+    "duration": 12142791375,
+    "finalOffset": 11225,
+    "swappedAt": "2026-12-05T13:08:23.116744-05:00"
+  },
+  "rebuildReads": 1213,
+  "rebuildReadErrors": 0,
+  "activeSchemaAfter": "projection_b",
+  "projectionConsistent": true
+}

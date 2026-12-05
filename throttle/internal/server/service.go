@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/mojibmohammad/mojib-systems/throttle/internal/lock"
-	"github.com/mojibmohammad/mojib-systems/throttle/internal/redisalgo"
+	"github.com/mojib2014/mojib-systems/throttle/internal/lock"
+	"github.com/mojib2014/mojib-systems/throttle/internal/redisalgo"
 	"github.com/redis/go-redis/v9"
 )
 
